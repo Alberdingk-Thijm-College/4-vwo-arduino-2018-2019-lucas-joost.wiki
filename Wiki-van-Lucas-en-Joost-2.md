@@ -1,1 +1,3 @@
-Welcome to the 4-vwo-arduino-2018-2019-lucas-joost wiki!
+welkom op de wiki van Lucas en Joost.
+
+Hierin vertellen we hoe de verschillende onderdelen werken door middel van plaatjes. De verschillende onderwerpen zijn gesorteerd onder verschillende pagina's. Er staat ook een werkwijze en Fritzing.
