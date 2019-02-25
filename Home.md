@@ -2,8 +2,7 @@
 
 
 
-## Uitleg voetganger:
-Wanneer er voetgangers op het kruispunt aankomen, drukken zij ook op een knop. Maar in tegenstelling tot de bus maakt bij de voetgangers wel de roulatie af voordat de voetganger op groen gaat. Als unit 4 bezig is en je drukt op allebei de knopjes tegelijk gaat eerst de bus en daarna de voetgangers.
+
 
 ## Fritzing:
 https://github.com/Alberdingk-Thijm-College/4-vwo-arduino-2018-2019-lucas-joost/blob/Bronnen/stoplicht.fzz
