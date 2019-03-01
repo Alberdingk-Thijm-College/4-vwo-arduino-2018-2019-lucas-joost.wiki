@@ -9,6 +9,9 @@ Hieronder is een screenshot van het bord op Fritzing en hierboven de link naar h
 Voor de basisoprdracht hebben we dit bord gebruikt: 
 <br>
 ![De afbeelding kon helaas niet worden geladen. Hier hoort een plaatje te staan van een breadboard die is aan gesloten zoals wij voor de basisopdracht bedacht hebben.](https://raw.githubusercontent.com/Alberdingk-Thijm-College/4-vwo-arduino-2018-2019-lucas-joost/Bronnen/fritzing%20basisopdracht.png) 
+<br>
+Hetzelfde bord, maar zonder de draden:
+<br>
 ![De afbeelding kon helaas niet worden geladen. Hier hoort een plaatje te staan van een breadboard die is aan gesloten zoals we voor de basisopdracht bedacht hebben, maar zonder de draden.](https://raw.githubusercontent.com/Alberdingk-Thijm-College/4-vwo-arduino-2018-2019-lucas-joost/Bronnen/fritzing%20basisopdracht%20zonder%20draden.png) 
 
 <br>
